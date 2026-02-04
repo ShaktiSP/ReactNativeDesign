@@ -1,0 +1,7 @@
+{
+  "name": "fistScreen",
+  "displayName": "fistScreen",
+  "plugins": [
+    "expo-asset"
+  ]
+}
